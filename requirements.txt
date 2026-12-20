@@ -1,0 +1,6 @@
+elevenlabs[pyaudio]==2.83.0
+python-dotenv==1.2.4
+pandas
+tavily-python
+pyautogui 
+psutil

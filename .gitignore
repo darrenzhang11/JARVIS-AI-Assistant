@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+jarvis_env/
+__pycache__/
+*.pyc
+conversation_log.txt
+memory.json
+screenshots/
+.vscode/
