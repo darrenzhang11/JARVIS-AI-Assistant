@@ -4,7 +4,11 @@ A voice-controlled artificial intelligence assistant built with Python, integrat
 
 ## Project Overview
 
-Inspired by JARVIS from Iron Man, this project explores how artificial intelligence can be integrated with everyday computer operations, business intelligence, and personal productivity.
+Inspired by JARVIS from Iron Man, this project explores how artificial intelligence can be integrated with everyday computer operations, business intelligence, and personal productivity.  
+
+## Application Preview
+
+![JARVIS Desktop Interface](assets/jarvis-dashboard.png)
 
 ## Key Features
 
